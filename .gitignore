@@ -21,3 +21,6 @@ storage/
 # Ignore system files
 .DS_Store
 Thumbs.db
+
+# Uploaded files (created when the app runs)
+Backend/uploads/
